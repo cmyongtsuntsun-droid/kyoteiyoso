@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T21:32:59.568952+00:00",
+ "generated_at": "2026-12-09T04:21:40.920940+00:00",
  "model": {
   "win_hit_rate": 0.5856,
   "exacta_hit_rate": 0.2354,
   "trifecta_hit_rate": 0.0875,
   "valid_races": 1028,
-  "trained_at": "2026-12-08T21:30:42.527095+00:00",
+  "trained_at": "2026-12-09T04:19:20.061015+00:00",
   "train_rows": 46728,
   "train_date_range": [
    "2026-10-10",
