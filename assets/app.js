@@ -388,7 +388,7 @@ function renderRaceCard(race) {
   const cond = [
     race.wind != null ? `風 ${race.wind}m` : null,
     race.wave != null ? `波 ${race.wave}cm` : null,
-  ].filter(Boolean).join(" / ");
+  ].filter(Boolean).join(" / ") || "風・波: 直前情報 未発表";
 
   const placeHead = showResult ? "<th>着</th>" : "";
   const resultBadge = showResult ? renderResultBadge(result) : "";

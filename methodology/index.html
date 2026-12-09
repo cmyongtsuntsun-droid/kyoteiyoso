@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>競艇AIのモデルと検証方法｜LightGBM LambdaRank・学習期間・的中率の算出条件</title>
+<meta name="description" content="競艇予想AIのモデル（LightGBM LambdaRank）の学習期間・検証期間・検証レース数、AI勝率の定義（未校正の相対値）と的中率の算出条件を公開しています。">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0f1923">
+<link rel="canonical" href="https://kyoteiyoso.adult-bank.jp/methodology/">
+<link rel="icon" href="../images/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../images/favicon.ico">
+<link rel="manifest" href="../site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="競艇予想AI">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="競艇AIのモデルと検証方法｜LightGBM LambdaRank・学習期間・的中率の算出条件">
+<meta property="og:description" content="競艇予想AIのモデル（LightGBM LambdaRank）の学習期間・検証期間・検証レース数、AI勝率の定義（未校正の相対値）と的中率の算出条件を公開しています。">
+<meta property="og:url" content="https://kyoteiyoso.adult-bank.jp/methodology/">
+<meta property="og:image" content="https://kyoteiyoso.adult-bank.jp/images/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="競艇AIのモデルと検証方法｜LightGBM LambdaRank・学習期間・的中率の算出条件">
+<meta name="twitter:description" content="競艇予想AIのモデル（LightGBM LambdaRank）の学習期間・検証期間・検証レース数、AI勝率の定義（未校正の相対値）と的中率の算出条件を公開しています。">
+<meta name="twitter:image" content="https://kyoteiyoso.adult-bank.jp/images/ogp.png">
+
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C7970R5QYQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-C7970R5QYQ');
+</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1>🚤 競艇予想AI <span class="page-title">モデルと検証方法</span></h1>
+    <nav class="page-nav" aria-label="パンくず">
+      <a href="../index.html">本日の予想</a>
+      <a href="../racers.html">選手分析</a>
+      <a href="../links.html">リンク集</a>
+      <span aria-current="page">モデルと検証方法</span>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+<article class="content-section">
+  <h2>モデルの仕組みと検証方法</h2>
+  <p>当サイトの予想は LightGBM のランキング学習（lambdarank）で、レース内の6艇の着順を予測しています。
+     ここでは学習・検証の条件と、表示している数値の意味を公開します。</p>
+
+  <h3>学習と検証の条件</h3>
+  <table class="boats"><tbody>
+    <tr><th>学習期間</th><td>2026-10-11 〜 2026-11-30（46,656 行）</td></tr>
+    <tr><th>検証期間</th><td>2026-12-01 〜 2026-12-09（7,776 行）</td></tr>
+    <tr><th>検証レース数</th><td>956 レース（1着が確定したレースのみ）</td></tr>
+    <tr><th>分割方法</th><td>日付で分割（末尾 15% の日を検証に使用）。学習に検証期間のデータは含めていません。</td></tr>
+    <tr><th>主なパラメータ</th><td>objective=lambdarank, learning_rate=0.05, num_leaves=20, min_child_samples=60, seed=42、早期終了 50 回</td></tr>
+    <tr><th>学習日時</th><td>2026-12-09T21:30:57.272592+00:00</td></tr>
+  </tbody></table>
+
+  <h3>検証成績（検証期間）</h3>
+  <table class="boats"><tbody>
+    <tr><th>単勝的中率（AI本命が1着）</th><td>58.7%</td></tr>
+    <tr><th>2連単的中率</th><td>22.9%</td></tr>
+    <tr><th>3連単的中率（推奨上位3艇の順序一致）</th><td>9.0%</td></tr>
+    <tr><th>1着確率の Brier スコア</th><td>0.0988（全艇 1/6 と予測した場合の基準値 0.1389。小さいほど良い）</td></tr>
+  </tbody></table>
+  <p>的中率は上記の期間・件数での結果です。検証期間が短いため統計的な不確実性が大きく、
+     将来の的中や収益を保証するものではありません。第三者による再検証も行っていません。</p>
+
+  <h3>「AI勝率」の意味</h3>
+  <p>lambdarank は艇どうしの順位を学習する手法で、出力スコアは確率ではありません。
+     サイトの「AI勝率」は、レース内の6艇のスコアを softmax で足して1にした相対的な値です。
+     <strong>確率としての校正（予測確率と実際の的中頻度の突き合わせ）は行っていません。</strong>
+     「30%」は、実際に3割勝つという意味ではなく、レース内での相対的な評価と受け取ってください。
+     3連単の推奨は、この値から Plackett-Luce モデルで組み合わせの順位を計算しています。</p>
+
+  <h3>重視している特徴量（重要度の上位）</h3>
+  <table class="boats"><thead><tr><th>特徴量</th><th>重要度の割合</th></tr></thead>
+  <tbody>
+<tr><td>course</td><td class="num">23.3%</td></tr>
+<tr><td>stadium_course_win_rate</td><td class="num">21.7%</td></tr>
+<tr><td>boat_number</td><td class="num">18.4%</td></tr>
+<tr><td>national_top1_dev</td><td class="num">13.9%</td></tr>
+<tr><td>national_top1</td><td class="num">9.9%</td></tr>
+<tr><td>exhibition_diff</td><td class="num">3.0%</td></tr>
+<tr><td>national_top2</td><td class="num">2.9%</td></tr>
+<tr><td>exhibition_rank</td><td class="num">1.2%</td></tr>
+  </tbody></table>
+
+  <h3>データと欠測の扱い</h3>
+  <p>データ元は BoatraceOpenAPI（番組表・直前情報・結果）で、番組表が停止した場合は公式の B ファイルで補完します。
+     展示タイムなどが未発表のときは中央値などで補完して計算しますが、画面には実測値のみを表示します。</p>
+  <p class="disclaimer">注意: 本サイトの予想は機械学習モデルによる参考情報であり、的中を保証するものではありません。
+     舟券の購入は自己責任で、20歳未満の方は購入できません。</p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>データソース: <a href="https://github.com/BoatraceOpenAPI" target="_blank" rel="noopener">BoatraceOpenAPI</a> /
+       予測モデル: LightGBM (lambdarank)（<a href="../methodology/">モデルと検証方法</a>）</p>
+    <p class="disclaimer">⚠️ 本サイトの予想は機械学習モデルによる参考情報です。的中を保証するものではありません。
+       舟券の購入は自己責任で、20歳未満の方は購入できません。</p>
+  </div>
+</footer>
+
+<button id="to-top-btn" class="to-top-btn" aria-label="ページ上部へ戻る">↑</button>
+<nav class="bottom-nav" aria-label="モバイルナビゲーション">
+  <div class="bottom-nav-inner container">
+    <a href="../index.html"><span class="bn-icon">🚤</span>本日の予想</a>
+    <a href="../racers.html"><span class="bn-icon">👤</span>選手分析</a>
+    <a href="../links.html"><span class="bn-icon">🔗</span>リンク集</a>
+  </div>
+</nav>
+
+<script src="../assets/mobile-ui.js"></script>
+<!-- sister-links-rollout -->
+<nav aria-label="姉妹サイト" style="max-width:1100px;margin:1.5rem auto;padding:12px 16px;border-top:1px solid rgba(128,128,128,.35);font-size:.9em;">
+  <strong>テーマの近い姉妹サイト</strong>
+  <ul style="display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:.5rem 0 0;padding-left:1.2rem;">
+    <li><a href="https://casino.adult-bank.jp/">賭博黙示録トネガワ</a></li>
+    <li><a href="https://keibadb.adult-bank.jp/">競馬データベース</a></li>
+    <li><a href="https://keibayoso.adult-bank.jp/">競馬予想データ</a></li>
+    <li><a href="https://keirindb.adult-bank.jp/">競輪データベース</a></li>
+    <li><a href="https://keirinyoso.adult-bank.jp/">競輪予想データ</a></li>
+  </ul>
+</nav>
+</body>
+</html>

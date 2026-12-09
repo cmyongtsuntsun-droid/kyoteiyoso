@@ -1,97 +1,87 @@
 {
- "races": 1028,
+ "races": 956,
  "bet_unit": 100,
  "valid_date_range": [
-  "2026-11-30",
-  "2026-12-08"
+  "2026-12-01",
+  "2026-12-09"
  ],
  "win": {
-  "hit_rate": 0.5807,
-  "roi": 0.89
+  "hit_rate": 0.5743,
+  "roi": 0.9032
  },
  "exacta": {
-  "hit_rate": 0.2325,
-  "roi": 0.8846
+  "hit_rate": 0.2197,
+  "roi": 0.789
  },
  "trifecta": {
-  "hit_rate": 0.0875,
-  "roi": 0.8884
+  "hit_rate": 0.0858,
+  "roi": 0.8642
  },
  "by_stadium_trifecta": [
   {
-   "stadium": "三国",
-   "races": 36,
-   "roi": 1.7194
-  },
-  {
-   "stadium": "鳴門",
-   "races": 68,
-   "roi": 1.5485
-  },
-  {
    "stadium": "蒲郡",
-   "races": 48,
-   "roi": 1.4563
+   "races": 36,
+   "roi": 1.8639
   },
   {
    "stadium": "戸田",
-   "races": 51,
-   "roi": 1.3412
-  },
-  {
-   "stadium": "下関",
-   "races": 48,
-   "roi": 1.1313
-  },
-  {
-   "stadium": "徳山",
-   "races": 63,
-   "roi": 1.1238
-  },
-  {
-   "stadium": "江戸川",
-   "races": 69,
-   "roi": 1.071
-  },
-  {
-   "stadium": "常滑",
-   "races": 60,
-   "roi": 1.0617
-  },
-  {
-   "stadium": "桐生",
-   "races": 12,
-   "roi": 1.0333
+   "races": 49,
+   "roi": 1.8245
   },
   {
    "stadium": "住之江",
    "races": 24,
-   "roi": 0.9917
+   "roi": 1.7083
   },
   {
-   "stadium": "びわこ",
-   "races": 61,
-   "roi": 0.9705
+   "stadium": "鳴門",
+   "races": 68,
+   "roi": 1.5471
   },
   {
-   "stadium": "大村",
-   "races": 60,
-   "roi": 0.8883
+   "stadium": "常滑",
+   "races": 70,
+   "roi": 1.29
   },
   {
-   "stadium": "唐津",
-   "races": 56,
-   "roi": 0.7054
+   "stadium": "徳山",
+   "races": 63,
+   "roi": 1.2444
+  },
+  {
+   "stadium": "三国",
+   "races": 48,
+   "roi": 1.0417
   },
   {
    "stadium": "芦屋",
    "races": 51,
-   "roi": 0.6353
+   "roi": 0.8078
   },
   {
-   "stadium": "多摩川",
-   "races": 53,
-   "roi": 0.5792
+   "stadium": "唐津",
+   "races": 44,
+   "roi": 0.8045
+  },
+  {
+   "stadium": "江戸川",
+   "races": 57,
+   "roi": 0.6421
+  },
+  {
+   "stadium": "福岡",
+   "races": 68,
+   "roi": 0.6368
+  },
+  {
+   "stadium": "宮島",
+   "races": 57,
+   "roi": 0.6228
+  },
+  {
+   "stadium": "びわこ",
+   "races": 61,
+   "roi": 0.5311
   },
   {
    "stadium": "若松",
@@ -99,29 +89,34 @@
    "roi": 0.5167
   },
   {
-   "stadium": "宮島",
-   "races": 57,
-   "roi": 0.4895
-  },
-  {
-   "stadium": "福岡",
-   "races": 59,
-   "roi": 0.4186
-  },
-  {
    "stadium": "浜名湖",
-   "races": 30,
-   "roi": 0.3933
+   "races": 18,
+   "roi": 0.4889
+  },
+  {
+   "stadium": "大村",
+   "races": 48,
+   "roi": 0.4083
   },
   {
    "stadium": "丸亀",
-   "races": 60,
-   "roi": 0.2067
+   "races": 48,
+   "roi": 0.3542
   },
   {
    "stadium": "尼崎",
-   "races": 38,
-   "roi": 0.1211
+   "races": 35,
+   "roi": 0.3171
+  },
+  {
+   "stadium": "下関",
+   "races": 36,
+   "roi": 0.1639
+  },
+  {
+   "stadium": "多摩川",
+   "races": 51,
+   "roi": 0.1098
   }
  ]
 }

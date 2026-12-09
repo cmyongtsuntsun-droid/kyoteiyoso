@@ -32,6 +32,7 @@ async function init() {
     openFromHash();
     renderList();
   } catch (err) {
+    status.hidden = false;
     status.textContent =
       "選手データの読み込みに失敗しました。python -m kyotei.cli racers を実行してください。 (" + err.message + ")";
     status.classList.add("error");
