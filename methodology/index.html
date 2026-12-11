@@ -55,20 +55,20 @@
 
   <h3>学習と検証の条件</h3>
   <table class="boats"><tbody>
-    <tr><th>学習期間</th><td>2026-10-12 〜 2026-12-01（46,584 行）</td></tr>
-    <tr><th>検証期間</th><td>2026-12-02 〜 2026-12-10（7,776 行）</td></tr>
-    <tr><th>検証レース数</th><td>1,027 レース（1着が確定したレースのみ）</td></tr>
+    <tr><th>学習期間</th><td>2026-10-13 〜 2026-12-02（46,440 行）</td></tr>
+    <tr><th>検証期間</th><td>2026-12-03 〜 2026-12-11（7,848 行）</td></tr>
+    <tr><th>検証レース数</th><td>1,125 レース（1着が確定したレースのみ）</td></tr>
     <tr><th>分割方法</th><td>日付で分割（末尾 15% の日を検証に使用）。学習に検証期間のデータは含めていません。</td></tr>
     <tr><th>主なパラメータ</th><td>objective=lambdarank, learning_rate=0.05, num_leaves=20, min_child_samples=60, seed=42、早期終了 50 回</td></tr>
-    <tr><th>学習日時</th><td>2026-12-10T21:31:01.242631+00:00</td></tr>
+    <tr><th>学習日時</th><td>2026-12-11T21:30:56.208666+00:00</td></tr>
   </tbody></table>
 
   <h3>検証成績（検証期間）</h3>
   <table class="boats"><tbody>
-    <tr><th>単勝的中率（AI本命が1着）</th><td>59.5%</td></tr>
-    <tr><th>2連単的中率</th><td>25.0%</td></tr>
-    <tr><th>3連単的中率（推奨上位3艇の順序一致）</th><td>9.8%</td></tr>
-    <tr><th>1着確率の Brier スコア</th><td>0.1036（全艇 1/6 と予測した場合の基準値 0.1389。小さいほど良い）</td></tr>
+    <tr><th>単勝的中率（AI本命が1着）</th><td>59.6%</td></tr>
+    <tr><th>2連単的中率</th><td>24.4%</td></tr>
+    <tr><th>3連単的中率（推奨上位3艇の順序一致）</th><td>9.2%</td></tr>
+    <tr><th>1着確率の Brier スコア</th><td>0.0943（全艇 1/6 と予測した場合の基準値 0.1389。小さいほど良い）</td></tr>
   </tbody></table>
   <p>的中率は上記の期間・件数での結果です。検証期間が短いため統計的な不確実性が大きく、
      将来の的中や収益を保証するものではありません。第三者による再検証も行っていません。</p>
@@ -83,14 +83,14 @@
   <h3>重視している特徴量（重要度の上位）</h3>
   <table class="boats"><thead><tr><th>特徴量</th><th>重要度の割合</th></tr></thead>
   <tbody>
-<tr><td>course</td><td class="num">33.3%</td></tr>
-<tr><td>stadium_course_win_rate</td><td class="num">26.3%</td></tr>
-<tr><td>national_top1_dev</td><td class="num">14.9%</td></tr>
-<tr><td>national_top1</td><td class="num">10.7%</td></tr>
-<tr><td>boat_number</td><td class="num">6.7%</td></tr>
-<tr><td>exhibition_diff</td><td class="num">2.2%</td></tr>
-<tr><td>national_top2</td><td class="num">1.1%</td></tr>
-<tr><td>exhibition_rank</td><td class="num">1.1%</td></tr>
+<tr><td>stadium_course_win_rate</td><td class="num">25.1%</td></tr>
+<tr><td>course</td><td class="num">22.0%</td></tr>
+<tr><td>national_top1_dev</td><td class="num">12.7%</td></tr>
+<tr><td>boat_number</td><td class="num">12.0%</td></tr>
+<tr><td>national_top1</td><td class="num">10.5%</td></tr>
+<tr><td>exhibition_diff</td><td class="num">2.8%</td></tr>
+<tr><td>national_top2</td><td class="num">1.7%</td></tr>
+<tr><td>national_top3</td><td class="num">1.3%</td></tr>
   </tbody></table>
 
   <h3>データと欠測の扱い</h3>
