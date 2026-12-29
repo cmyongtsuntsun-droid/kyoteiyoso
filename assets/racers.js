@@ -120,6 +120,12 @@ function filteredRacers() {
   return list;
 }
 
+// 直近の1着率が通算より上か下か (racerlist.py の _trend と同じ)
+function trend(s) {
+  if (s.recent_win_rate == null || s.win_rate == null || s.recent_win_rate === s.win_rate) return "";
+  return s.recent_win_rate > s.win_rate ? " up" : " down";
+}
+
 function renderList() {
   const wrap = document.getElementById("racer-list");
   const list = filteredRacers();
@@ -140,11 +146,11 @@ function renderList() {
         <td class="racer-name-cell">${nameCell}</td>
         <td><span class="class-badge class-${esc(r.racer_class)}">${esc(r.racer_class)}</span></td>
         <td>${s.races}</td>
-        <td class="num strong">${pct(s.win_rate)}</td>
+        <td class="num strong">${pct(s.win_rate)}<span class="meter" style="--v:${((s.win_rate ?? 0) * 100).toFixed(1)}%"></span></td>
         <td class="num">${pct(s.top2_rate)}</td>
         <td class="num">${pct(s.top3_rate)}</td>
         <td class="num">${fmt(s.avg_st)}</td>
-        <td class="num">${pct(s.recent_win_rate)}</td>
+        <td class="num trend${trend(s)}">${pct(s.recent_win_rate)}</td>
       </tr>`;
     })
     .join("");
@@ -168,6 +174,19 @@ function renderList() {
       location.hash = tr.dataset.racer;
     });
   });
+}
+
+// 直近の着順を丸で並べる (右が最新)。seo.py の _form_strip と同じ
+function formStrip(races) {
+  const items = [...races]
+    .reverse()
+    .map((race) => {
+      const p = race.place >= 1 && race.place <= 6 ? race.place : 0;
+      return `<li class="p${p}">${p || "－"}</li>`;
+    })
+    .join("");
+  return `<ol class="form-strip" aria-label="直近の着順（右が最新）">${items}</ol>
+    <p class="list-note">丸の数字は着順（－は失格・欠場など）。右が最新です。</p>`;
 }
 
 function renderDetail() {
@@ -233,6 +252,8 @@ function renderDetail() {
       <div class="stat-chip">ST安定度(σ)<strong>${fmt(s.st_std)}</strong></div>
       <div class="stat-chip">展示平均<strong>${fmt(s.avg_exhibition_time)}</strong></div>
     </div>
+    <h3>直近の調子</h3>
+    ${formStrip(r.recent_races)}
     <div class="detail-grid">
       <section>
         <h3>コース別成績</h3>

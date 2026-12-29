@@ -610,8 +610,8 @@ tr:has(.boat-6) .prob-bar { background: var(--boat6-bg); }
    結果ありのカードは「着」列が増えるため、見出しの数(8個)で見分ける。HTMLには残る。 */
 @media (max-width: 560px) {
   .race-card .table-scroll table.boats { min-width: 0; }
-  .race-card table.boats:not(:has(th:nth-child(8))) :is(th, td):nth-child(n+4):nth-child(-n+6),
-  .race-card table.boats:has(th:nth-child(8)) :is(th, td):nth-child(n+5):nth-child(-n+7) { display: none; }
+  .race-card:not(.detail-card) table.boats:not(:has(th:nth-child(8))) :is(th, td):nth-child(n+4):nth-child(-n+6),
+  .race-card:not(.detail-card) table.boats:has(th:nth-child(8)) :is(th, td):nth-child(n+5):nth-child(-n+7) { display: none; }
   .race-card .prob-bar-wrap { min-width: 36px; }
 }
 
@@ -642,3 +642,127 @@ tr:has(.boat-6) .prob-bar { background: var(--boat6-bg); }
   .app-promo-cta { flex: 1 1 100%; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) { .app-promo-link:hover { transform: none; } }
+
+/* ===== 数字は艇番色の横棒で見せる ===== */
+.meter {
+  display: block; height: 8px; border-radius: 999px; margin-top: 4px;
+  background: linear-gradient(90deg, var(--bar, var(--accent)) var(--v), rgba(255, 255, 255, .1) var(--v));
+}
+.m-1 { --bar: var(--boat1-bg); }
+.m-2 { --bar: #8d939c; }  /* 黒は背景に沈むため灰色 */
+.m-3 { --bar: var(--boat3-bg); }
+.m-4 { --bar: var(--boat4-bg); }
+.m-5 { --bar: var(--boat5-bg); }
+.m-6 { --bar: var(--boat6-bg); }
+td.rate { min-width: 64px; }
+.sort-btn { font: inherit; color: inherit; background: none; border: 0; padding: 4px 0; cursor: pointer; }
+.sort-btn::after { content: " ↕"; }
+th[aria-sort] .sort-btn { color: var(--accent2); }
+th[aria-sort] .sort-btn::after { content: " ↓"; }
+
+/* 注目レース: 艇番バッジ + 選手名 */
+.highlight-pick { display: flex; align-items: center; gap: 8px; font-size: 0.95rem; color: var(--text); }
+.highlight-card .meter { height: 10px; margin-top: 0; }
+
+/* 過去の予想: 的中の割合が下の棒で分かるタイル */
+.content-section ul.archive-grid, .archive-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(136px, 1fr));
+  gap: 8px; list-style: none; padding: 0;
+}
+.archive-grid a {
+  display: flex; flex-direction: column; align-items: center; padding: 10px 8px 14px;
+  border-radius: 12px; text-decoration: none; color: var(--text);
+  background: linear-gradient(90deg, var(--hit) var(--rate), rgba(255, 255, 255, .1) var(--rate)) bottom / 100% 6px no-repeat var(--panel-light);
+}
+.archive-grid a:hover { outline: 2px solid var(--accent); }
+.archive-grid span { font-size: 0.78rem; color: var(--text-dim); }
+
+/* 日付・競艇場の横スクロールは、バーを隠してすっきり見せる */
+.day-nav, .stadium-nav { scrollbar-width: none; }
+.day-nav::-webkit-scrollbar, .stadium-nav::-webkit-scrollbar { display: none; }
+
+/* スマホ: 注目レースは2列で一度に見渡せるように */
+@media (max-width: 560px) {
+  .highlight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .highlight-card { padding: 12px; }
+  .highlight-pick { font-size: 0.85rem; gap: 6px; }
+  .highlight-conf { font-size: 0.9rem; }
+}
+
+/* PC: 注目レース6件は3列×2段で揃える */
+@media (min-width: 900px) { .highlight-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ===== 予想表: 3連単は艇番バッジ、的中と着順は色で ===== */
+.combo { display: inline-flex; gap: 3px; font-size: 0; vertical-align: middle; }  /* 区切り「-」は読み上げ用に残す */
+.combo .boat-badge { width: 22px; height: 22px; line-height: 22px; border-radius: 6px; font-size: 0.8rem; }
+.combo-chip { display: inline-flex; align-items: center; gap: 4px; padding: 5px 12px 5px 6px; }
+.race-card:has(.hit-badge.hit) { border-color: var(--hit); }
+.race-card td.place-cell { min-width: 28px; text-align: center; }
+.race-card td.place-cell:is(.place-1, .place-2, .place-3) {
+  color: #14202b; font-weight: 800;
+  background: radial-gradient(circle 12px, var(--medal) 96%, transparent 100%);
+}
+.race-card td.place-1 { --medal: #ffd447; }
+.race-card td.place-2 { --medal: #d3dde6; }
+.race-card td.place-3 { --medal: #e0a070; }
+
+/* 3連単チップ内の文字色指定より、艇番の色を優先する */
+.combo-chip .combo { font-size: 0; }
+.combo-chip .combo .boat-badge { margin: 0; font-size: 0.8rem; opacity: 1; }
+.combo-chip .combo .boat-badge:is(.boat-1, .boat-5) { color: #1b1b1b; }
+.combo-chip .combo .boat-badge:is(.boat-2, .boat-3, .boat-4, .boat-6) { color: #fff; }
+
+/* レース番号の切り替えは、スマホでは6個ずつ並べて全部見せる */
+@media (max-width: 680px) {
+  main .stadium-nav { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; overflow: visible; }
+  main .stadium-nav .stadium-btn { padding: 8px 0; text-align: center; }
+}
+
+/* ===== 選手分析 ===== */
+.trend.up { color: var(--hit); }
+.trend.up::after { content: " ▲"; }
+.trend.down { color: #ff8a80; }
+.trend.down::after { content: " ▼"; }
+.form-strip { display: grid; grid-template-columns: repeat(10, minmax(0, 30px)); gap: 4px; list-style: none; padding: 0; margin: 8px 0 2px; }
+.content-section ol.form-strip, .form-strip { padding-left: 0; }
+.form-strip li {
+  aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%;
+  font-weight: 800; background: var(--panel-light); color: var(--text-dim);
+}
+.form-strip .p1 { background: #ffd447; color: #3a2a00; }
+.form-strip .p2 { background: #d3dde6; color: #1b2a36; }
+.form-strip .p3 { background: #e0a070; color: #3a1f08; }
+.racer-table tbody tr:nth-child(-n+3) td:first-child { color: var(--accent2); font-weight: 800; font-size: 1.1rem; }
+
+/* スマホ: 一覧は1選手=1枚のカードにして、全項目を切れずに見せる */
+@media (max-width: 560px) {
+  .table-scroll table.racer-table { display: block; min-width: 0; background: none; }
+  .racer-table thead { display: none; }
+  .racer-table tbody { display: grid; gap: 8px; }
+  .racer-table tr {
+    display: grid; grid-template-columns: 2.2em repeat(6, minmax(0, 1fr)); gap: 2px 6px; align-items: center;
+    background: var(--panel); border-radius: 14px; padding: 10px;
+  }
+  .table-scroll table.racer-table td { border: 0; padding: 0; }
+  .racer-table td:nth-child(1) { grid-area: 1 / 1 / 4 / 2; }
+  .racer-table td:nth-child(3) { grid-area: 1 / 2 / 2 / 5; font-size: 1rem; white-space: normal; }
+  .racer-table td:nth-child(4) { grid-area: 1 / 5 / 2 / 6; }
+  .racer-table td:nth-child(6) { grid-area: 1 / 6 / 2 / 8; font-size: 1.15rem; }
+  .racer-table td:nth-child(2) { grid-area: 2 / 2 / 3 / 4; }
+  .racer-table td:nth-child(5) { grid-area: 2 / 4 / 3 / 6; }
+  .racer-table td:nth-child(7) { grid-area: 2 / 6 / 3 / 8; }
+  .racer-table td:nth-child(8) { grid-area: 3 / 2 / 4 / 4; }
+  .racer-table td:nth-child(9) { grid-area: 3 / 4 / 4 / 6; }
+  .racer-table td:nth-child(10) { grid-area: 3 / 6 / 4 / 8; }
+  .racer-table td:is(:nth-child(2), :nth-child(5), :nth-child(n+7)) { font-size: 0.78rem; }
+  .racer-table td:is(:nth-child(2), :nth-child(5), :nth-child(n+7))::before { color: var(--text-dim); margin-right: 4px; }
+  .racer-table td:nth-child(2)::before { content: "登番"; }
+  .racer-table td:nth-child(5)::before { content: "出走"; }
+  .racer-table td:nth-child(7)::before { content: "2連対"; }
+  .racer-table td:nth-child(8)::before { content: "3連対"; }
+  .racer-table td:nth-child(9)::before { content: "ST"; }
+  .racer-table td:nth-child(10)::before { content: "直近"; }
+  .detail-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .detail-chips .stat-chip { min-width: 0; padding: 10px 2px; }
+  .detail-chips .stat-chip strong { font-size: 1.1rem; }
+}

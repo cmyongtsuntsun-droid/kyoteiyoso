@@ -174,8 +174,9 @@ function renderHighlights(races) {
       return `<button class="highlight-card" data-anchor="${anchor}" data-stadium="${race.stadium_number}">
         <span class="highlight-rank">信頼度 ${i + 1}位</span>
         <span class="highlight-where">${esc(race.stadium_name)} ${race.race_number}R</span>
-        <span class="highlight-pick">本命 ${top.boat_number}号艇 ${esc(top.racer_name ?? "-")}</span>
-        <span class="highlight-conf">AI勝率 ${prob}%</span>
+        <span class="highlight-pick"><span class="boat-badge boat-${top.boat_number}">${top.boat_number}<span class="sr-only">号艇</span></span>${esc(top.racer_name ?? "-")}</span>
+        <span class="highlight-conf">AI相対評価 ${prob}%</span>
+        <span class="meter m-${top.boat_number}" style="--v:${prob}%"></span>
       </button>`;
     })
     .join("");
@@ -201,18 +202,17 @@ function raceReason(race) {
   if (!top) return "";
   const reasons = [];
   if (top.boat_number === 1) reasons.push("1コースからのイン逃げが期待できる");
-  const maxBy = (key) =>
-    boats.reduce((best, b) => ((b[key] ?? -Infinity) > (best[key] ?? -Infinity) ? b : best), boats[0]);
-  if (maxBy("national_top1") === top && top.national_top1 != null) reasons.push("全国勝率がレース内トップ");
-  if (maxBy("motor_top2") === top && top.motor_top2 != null) reasons.push("モーター2連率が上位");
-  const withExh = boats.filter((b) => b.exhibition_time != null);
-  if (withExh.length) {
-    const fastest = withExh.reduce((best, b) => (b.exhibition_time < best.exhibition_time ? b : best));
-    if (fastest === top) reasons.push("展示タイムが最速");
-  }
+  // 値があり、他艇と差があるうえで最良の場合だけ根拠にする (racecard.py と同じ)
+  const isBest = (key, pick = Math.max) => {
+    const values = boats.map((b) => b[key]).filter((v) => v != null);
+    return top[key] != null && new Set(values).size > 1 && top[key] === pick(...values);
+  };
+  if (isBest("national_top1")) reasons.push("全国勝率がレース内トップ");
+  if (top.motor_top2 > 0 && isBest("motor_top2")) reasons.push("モーター2連率が上位");
+  if (isBest("exhibition_time", Math.min)) reasons.push("展示タイムが最速");
   const prob = Math.round((top.win_probability ?? 0) * 1000) / 10;
   if (reasons.length === 0) reasons.push("総合力でわずかに上位");
-  return `<strong>本命 ${top.boat_number}号艇 ${esc(top.racer_name ?? "-")}</strong>（AI勝率 ${prob.toFixed(1)}%）。`
+  return `<strong>本命 ${top.boat_number}号艇 ${esc(top.racer_name ?? "-")}</strong>（AI相対評価 ${prob.toFixed(1)}%）。`
     + `${reasons.join("・")}。`;
 }
 
@@ -238,6 +238,12 @@ function renderDayNav() {
       </button>`;
     })
     .join("");
+  // 横スクロールする端末では、選んでいる日を中央に寄せる
+  const active = nav.querySelector(".day-btn.active");
+  if (active) {
+    const [a, n] = [active.getBoundingClientRect(), nav.getBoundingClientRect()];
+    nav.scrollLeft += a.left - n.left - (n.width - a.width) / 2;
+  }
   nav.querySelectorAll(".day-btn").forEach((btn) => {
     btn.addEventListener("click", () => selectDate(btn.dataset.date));
   });
@@ -248,7 +254,7 @@ function renderDayNav() {
 function renderMeta(day) {
   const el = document.getElementById("meta-info");
   const generated = state.data.generated_at
-    ? new Date(state.data.generated_at).toLocaleString("ja-JP")
+    ? new Date(state.data.generated_at).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" }) + "（日本時間）"
     : "-";
   let line = `対象日: ${day.race_date ?? "-"} / 全${day.race_count}レース / 予測生成: ${generated}`;
   if (day.has_results && day.result_summary) {
@@ -381,7 +387,7 @@ function renderRaceCard(race) {
 
   const combos = (race.trifecta || [])
     .map((c) =>
-      `<span class="combo-chip"><strong>${esc(c.combination)}</strong><span>${(c.probability * 100).toFixed(1)}%</span></span>`)
+      `<span class="combo-chip">${comboBadges(c.combination)}<span>${(c.probability * 100).toFixed(1)}%</span></span>`)
     .join("");
 
   const closeTime = typeof race.race_closed_at === "string" ? race.race_closed_at.slice(11, 16) : "-";
@@ -406,12 +412,14 @@ function renderRaceCard(race) {
       <button class="share-btn" data-anchor="${anchor}" data-title="${esc(shareTitle)}">🔗 共有</button>
     </div>
     ${cond ? `<div class="race-cond">${esc(cond)}</div>` : ""}
+    ${race.predicted_at && race.race_closed_at && race.predicted_at > race.race_closed_at
+      ? '<div class="race-cond">締切後の算出（事前公開の予想ではないため、的中率には含めません）</div>' : ""}
     ${resultBadge}
     <div class="race-reason">${raceReason(race)}</div>
     <div class="table-scroll">
       <table class="boats">
         <thead><tr>
-          <th>予測</th>${placeHead}<th>艇</th><th>選手</th><th>全国勝率</th><th>M2連率</th><th>展示T</th><th colspan="2">勝率(AI)</th>
+          <th>予測</th>${placeHead}<th>艇</th><th>選手</th><th>全国勝率</th><th>M2連率</th><th>展示T</th><th colspan="2">AI相対評価</th>
         </tr></thead>
         <tbody>${rows}</tbody>
       </table>
@@ -419,6 +427,15 @@ function renderRaceCard(race) {
     <div class="trifecta"><span class="trifecta-label">3連単推奨:</span>${combos}</div>
     ${resultLine}
   </article>`;
+}
+
+// 「1-3-2」を艇番バッジで描く (racecard.py の _combo と同じ)
+function comboBadges(combination) {
+  const badges = String(combination)
+    .split("-")
+    .map((n) => `<span class="boat-badge boat-${esc(n)}">${esc(n)}</span>`)
+    .join("-");
+  return `<strong class="combo">${badges}</strong>`;
 }
 
 function renderResultBadge(result) {
@@ -433,7 +450,7 @@ function renderResultBadge(result) {
 
 function renderResultLine(result) {
   if (!result.actual_trifecta) return "";
-  return `<div class="result-line">結果(3連単): <strong>${esc(result.actual_trifecta)}</strong></div>`;
+  return `<div class="result-line">結果(3連単): ${comboBadges(result.actual_trifecta)}</div>`;
 }
 
 function racerLink(boat) {

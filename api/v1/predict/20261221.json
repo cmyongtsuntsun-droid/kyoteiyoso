@@ -6,11 +6,11 @@
  "is_future": false,
  "has_results": true,
  "result_summary": {
-  "races_with_result": 132,
-  "win_hits": 71,
-  "trifecta_hits": 17,
-  "win_hit_rate": 0.5379,
-  "trifecta_hit_rate": 0.1288
+  "races_with_result": 144,
+  "win_hits": 82,
+  "trifecta_hits": 19,
+  "win_hit_rate": 0.5694,
+  "trifecta_hit_rate": 0.1319
  },
  "races": [
   {
@@ -1357,7 +1357,7 @@
      "score": 1.0191,
      "win_probability": 0.489,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -1372,7 +1372,7 @@
      "score": -0.5083,
      "win_probability": 0.1062,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 3,
@@ -1387,7 +1387,7 @@
      "score": -0.9265,
      "win_probability": 0.0699,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 4,
@@ -1402,7 +1402,7 @@
      "score": -1.0732,
      "win_probability": 0.0603,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 5,
@@ -1417,7 +1417,7 @@
      "score": -0.0363,
      "win_probability": 0.1702,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 6,
@@ -1432,7 +1432,7 @@
      "score": -0.5249,
      "win_probability": 0.1044,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -1458,10 +1458,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-4-5",
+    "win_hit": true,
     "trifecta_hit": false
    }
   },
@@ -1489,7 +1489,7 @@
      "score": 1.4149,
      "win_probability": 0.4902,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 2,
@@ -1504,7 +1504,7 @@
      "score": 0.3741,
      "win_probability": 0.1731,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 3,
@@ -1519,7 +1519,7 @@
      "score": -0.2743,
      "win_probability": 0.0905,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -1534,7 +1534,7 @@
      "score": -0.5034,
      "win_probability": 0.072,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 5,
@@ -1549,7 +1549,7 @@
      "score": -0.3112,
      "win_probability": 0.0872,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 6,
@@ -1564,7 +1564,7 @@
      "score": -0.3142,
      "win_probability": 0.087,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -1590,9 +1590,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 2,
+    "actual_trifecta": "2-5-3",
     "win_hit": false,
     "trifecta_hit": false
    }
@@ -6109,7 +6109,7 @@
      "score": 1.7562,
      "win_probability": 0.5767,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -6124,7 +6124,7 @@
      "score": -0.0239,
      "win_probability": 0.0972,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 3,
@@ -6154,7 +6154,7 @@
      "score": -0.3495,
      "win_probability": 0.0702,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 5,
@@ -6169,7 +6169,7 @@
      "score": -0.1905,
      "win_probability": 0.0823,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 6,
@@ -6184,7 +6184,7 @@
      "score": -1.2551,
      "win_probability": 0.0284,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 3
     }
    ],
    "trifecta": [
@@ -6210,10 +6210,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-5-6",
+    "win_hit": true,
     "trifecta_hit": false
    }
   },
@@ -6241,7 +6241,7 @@
      "score": 1.5077,
      "win_probability": 0.5482,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -6256,7 +6256,7 @@
      "score": -0.376,
      "win_probability": 0.0833,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 3,
@@ -6271,7 +6271,7 @@
      "score": -0.2893,
      "win_probability": 0.0909,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -6286,7 +6286,7 @@
      "score": 0.3392,
      "win_probability": 0.1704,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -6301,7 +6301,7 @@
      "score": -0.4817,
      "win_probability": 0.075,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -6316,7 +6316,7 @@
      "score": -1.3267,
      "win_probability": 0.0322,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -6342,10 +6342,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-4",
+    "win_hit": true,
     "trifecta_hit": false
    }
   },
@@ -14029,7 +14029,7 @@
      "score": 1.7949,
      "win_probability": 0.6536,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -14044,7 +14044,7 @@
      "score": -0.2113,
      "win_probability": 0.0879,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 3,
@@ -14059,7 +14059,7 @@
      "score": -0.1808,
      "win_probability": 0.0906,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -14074,7 +14074,7 @@
      "score": 0.0791,
      "win_probability": 0.1175,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 5,
@@ -14089,7 +14089,7 @@
      "score": -1.4375,
      "win_probability": 0.0258,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -14104,7 +14104,7 @@
      "score": -1.4901,
      "win_probability": 0.0245,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -14130,11 +14130,11 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
-    "trifecta_hit": false
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-4-3",
+    "win_hit": true,
+    "trifecta_hit": true
    }
   },
   {
@@ -14161,7 +14161,7 @@
      "score": 1.8265,
      "win_probability": 0.6671,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -14176,7 +14176,7 @@
      "score": -0.2243,
      "win_probability": 0.0858,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -14191,7 +14191,7 @@
      "score": 0.0117,
      "win_probability": 0.1087,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 4,
@@ -14206,7 +14206,7 @@
      "score": -0.5886,
      "win_probability": 0.0596,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 5,
@@ -14221,7 +14221,7 @@
      "score": -1.0484,
      "win_probability": 0.0376,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -14236,7 +14236,7 @@
      "score": -0.9584,
      "win_probability": 0.0412,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -14262,10 +14262,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-4-2",
+    "win_hit": true,
     "trifecta_hit": false
    }
   },
@@ -15085,7 +15085,7 @@
      "score": 1.8322,
      "win_probability": 0.7042,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -15100,7 +15100,7 @@
      "score": -0.7204,
      "win_probability": 0.0548,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -15115,7 +15115,7 @@
      "score": -1.0105,
      "win_probability": 0.041,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 4,
@@ -15130,7 +15130,7 @@
      "score": -0.1076,
      "win_probability": 0.1012,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -15145,7 +15145,7 @@
      "score": -1.2466,
      "win_probability": 0.0324,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -15160,7 +15160,7 @@
      "score": -0.5313,
      "win_probability": 0.0663,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -15186,10 +15186,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-4",
+    "win_hit": true,
     "trifecta_hit": false
    }
   },
@@ -15217,7 +15217,7 @@
      "score": 1.6421,
      "win_probability": 0.5874,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -15232,7 +15232,7 @@
      "score": 0.2147,
      "win_probability": 0.1409,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -15262,7 +15262,7 @@
      "score": -0.1795,
      "win_probability": 0.095,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 5,
@@ -15277,7 +15277,7 @@
      "score": -1.8659,
      "win_probability": 0.0176,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -15318,10 +15318,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-4-2",
+    "win_hit": true,
     "trifecta_hit": false
    }
   },
@@ -15349,7 +15349,7 @@
      "score": 1.4525,
      "win_probability": 0.6221,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -15364,7 +15364,7 @@
      "score": -0.5033,
      "win_probability": 0.088,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -15379,7 +15379,7 @@
      "score": -0.1591,
      "win_probability": 0.1241,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -15394,7 +15394,7 @@
      "score": -0.9744,
      "win_probability": 0.0549,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -15409,7 +15409,7 @@
      "score": -1.2564,
      "win_probability": 0.0414,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -15424,7 +15424,7 @@
      "score": -0.7405,
      "win_probability": 0.0694,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -15450,11 +15450,11 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
-    "trifecta_hit": false
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-2",
+    "win_hit": true,
+    "trifecta_hit": true
    }
   },
   {
@@ -15481,7 +15481,7 @@
      "score": 1.6748,
      "win_probability": 0.6516,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -15496,7 +15496,7 @@
      "score": -0.0917,
      "win_probability": 0.1114,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -15511,7 +15511,7 @@
      "score": -0.713,
      "win_probability": 0.0598,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 4,
@@ -15526,7 +15526,7 @@
      "score": -0.3147,
      "win_probability": 0.0891,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 5,
@@ -15541,7 +15541,7 @@
      "score": -1.343,
      "win_probability": 0.0319,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -15556,7 +15556,7 @@
      "score": -0.7744,
      "win_probability": 0.0563,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 3
     }
    ],
    "trifecta": [
@@ -15582,10 +15582,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-6",
+    "win_hit": true,
     "trifecta_hit": false
    }
   },
@@ -15613,7 +15613,7 @@
      "score": 1.7894,
      "win_probability": 0.6549,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -15628,7 +15628,7 @@
      "score": 0.2617,
      "win_probability": 0.1421,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -15643,7 +15643,7 @@
      "score": -0.4995,
      "win_probability": 0.0664,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -15658,7 +15658,7 @@
      "score": -0.3919,
      "win_probability": 0.0739,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 5,
@@ -15673,7 +15673,7 @@
      "score": -1.2485,
      "win_probability": 0.0314,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -15688,7 +15688,7 @@
      "score": -1.2531,
      "win_probability": 0.0312,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -15714,10 +15714,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-2",
+    "win_hit": true,
     "trifecta_hit": false
    }
   },
@@ -15745,7 +15745,7 @@
      "score": 1.8265,
      "win_probability": 0.6195,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -15760,7 +15760,7 @@
      "score": -0.092,
      "win_probability": 0.091,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -15775,7 +15775,7 @@
      "score": 0.3781,
      "win_probability": 0.1456,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -15790,7 +15790,7 @@
      "score": -0.2682,
      "win_probability": 0.0763,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 5,
@@ -15805,7 +15805,7 @@
      "score": -0.882,
      "win_probability": 0.0413,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -15820,7 +15820,7 @@
      "score": -1.3297,
      "win_probability": 0.0264,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -15846,10 +15846,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-3",
+    "win_hit": true,
     "trifecta_hit": false
    }
   },

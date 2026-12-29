@@ -1,21 +1,21 @@
 {
- "races": 1464,
+ "races": 1476,
  "bet_unit": 100,
  "valid_date_range": [
   "2026-12-20",
   "2026-12-28"
  ],
  "win": {
-  "hit_rate": 0.5765,
-  "roi": 0.9247
+  "hit_rate": 0.5793,
+  "roi": 0.9263
  },
  "exacta": {
-  "hit_rate": 0.2555,
-  "roi": 0.843
+  "hit_rate": 0.2554,
+  "roi": 0.8423
  },
  "trifecta": {
-  "hit_rate": 0.1243,
-  "roi": 0.9917
+  "hit_rate": 0.1247,
+  "roi": 0.9935
  },
  "by_stadium_trifecta": [
   {
@@ -35,8 +35,8 @@
   },
   {
    "stadium": "下関",
-   "races": 70,
-   "roi": 1.47
+   "races": 72,
+   "roi": 1.5264
   },
   {
    "stadium": "唐津",
@@ -80,8 +80,8 @@
   },
   {
    "stadium": "若松",
-   "races": 66,
-   "roi": 0.8348
+   "races": 72,
+   "roi": 0.8708
   },
   {
    "stadium": "徳山",
@@ -110,8 +110,8 @@
   },
   {
    "stadium": "蒲郡",
-   "races": 82,
-   "roi": 0.6866
+   "races": 84,
+   "roi": 0.6702
   },
   {
    "stadium": "宮島",
@@ -125,8 +125,8 @@
   },
   {
    "stadium": "桐生",
-   "races": 70,
-   "roi": 0.5371
+   "races": 72,
+   "roi": 0.5222
   },
   {
    "stadium": "鳴門",
