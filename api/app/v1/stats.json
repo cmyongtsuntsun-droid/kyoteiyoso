@@ -1,0 +1,1 @@
+{"model":{"valid_races":1644,"win_hit_rate":0.5633,"exacta_hit_rate":0.2263,"trifecta_hit_rate":0.104,"valid_date_range":["2026-12-23","2026-12-31"],"trained_at":"2027-01-01T12:01:51.196131+00:00"},"backtest":{"races":1644,"win":{"hit_rate":0.5633,"roi":0.9211},"exacta":{"hit_rate":0.2263,"roi":0.7641},"trifecta":{"hit_rate":0.104,"roi":0.7909}}}

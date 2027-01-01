@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "jp.kyoteiyoso.app",
+      "sha256_cert_fingerprints": [
+        "DD:9A:DA:E8:D5:73:CF:90:18:F9:35:3A:D1:29:70:88:A8:04:1A:4B:5B:14:51:23:B3:8A:3C:CB:69:33:EF:BB"
+      ]
+    }
+  }
+]
