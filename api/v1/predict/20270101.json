@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-01T12:03:12.206438+00:00",
+ "generated_at": "2027-01-01T21:32:18.196101+00:00",
  "race_date": "2027-01-01",
  "race_count": 180,
- "is_today": true,
+ "is_today": false,
  "is_future": false,
  "has_results": true,
  "result_summary": {
-  "races_with_result": 105,
-  "win_hits": 47,
-  "trifecta_hits": 3,
-  "win_hit_rate": 0.4476,
-  "trifecta_hit_rate": 0.0286
+  "races_with_result": 144,
+  "win_hits": 75,
+  "trifecta_hits": 6,
+  "win_hit_rate": 0.5208,
+  "trifecta_hit_rate": 0.0417
  },
  "races": [
   {
@@ -2032,7 +2032,7 @@
      "score": 0.5136,
      "win_probability": 0.2903,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -2047,7 +2047,7 @@
      "score": 0.0909,
      "win_probability": 0.1902,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -2062,7 +2062,7 @@
      "score": 0.0706,
      "win_probability": 0.1864,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 4,
@@ -2077,7 +2077,7 @@
      "score": -0.3363,
      "win_probability": 0.1241,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 5,
@@ -2092,7 +2092,7 @@
      "score": -0.4587,
      "win_probability": 0.1098,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 6,
@@ -2107,7 +2107,7 @@
      "score": -0.561,
      "win_probability": 0.0991,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 2
     }
    ],
    "trifecta": [
@@ -2133,10 +2133,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-6-2",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -2165,7 +2165,7 @@
      "score": 0.5458,
      "win_probability": 0.2936,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 2,
@@ -2180,7 +2180,7 @@
      "score": -0.0136,
      "win_probability": 0.1678,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -2195,7 +2195,7 @@
      "score": -0.2317,
      "win_probability": 0.1349,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -2210,7 +2210,7 @@
      "score": 0.0372,
      "win_probability": 0.1765,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 5,
@@ -2225,7 +2225,7 @@
      "score": -0.2543,
      "win_probability": 0.1319,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -2240,7 +2240,7 @@
      "score": -0.5797,
      "win_probability": 0.0953,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -2266,9 +2266,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 4,
+    "actual_trifecta": "4-2-3",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -2298,7 +2298,7 @@
      "score": 0.2556,
      "win_probability": 0.2362,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 2,
@@ -2313,7 +2313,7 @@
      "score": -0.0136,
      "win_probability": 0.1804,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 3,
@@ -2328,7 +2328,7 @@
      "score": -0.0392,
      "win_probability": 0.1759,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 4,
@@ -2343,7 +2343,7 @@
      "score": -0.1598,
      "win_probability": 0.1559,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 5,
@@ -2358,7 +2358,7 @@
      "score": -0.5157,
      "win_probability": 0.1092,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 6,
@@ -2373,7 +2373,7 @@
      "score": -0.25,
      "win_probability": 0.1424,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 3
     }
    ],
    "trifecta": [
@@ -2399,9 +2399,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 2,
+    "actual_trifecta": "2-4-6",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -2431,7 +2431,7 @@
      "score": 0.5136,
      "win_probability": 0.2849,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 2,
@@ -2446,7 +2446,7 @@
      "score": -0.1336,
      "win_probability": 0.1491,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 3,
@@ -2461,7 +2461,7 @@
      "score": 0.1488,
      "win_probability": 0.1978,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 4,
@@ -2476,7 +2476,7 @@
      "score": -0.0753,
      "win_probability": 0.1581,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -2491,7 +2491,7 @@
      "score": -0.3964,
      "win_probability": 0.1147,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -2506,7 +2506,7 @@
      "score": -0.5797,
      "win_probability": 0.0955,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -2532,9 +2532,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 3,
+    "actual_trifecta": "3-1-4",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -2564,7 +2564,7 @@
      "score": 0.5458,
      "win_probability": 0.31,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -2579,7 +2579,7 @@
      "score": -0.1583,
      "win_probability": 0.1533,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 3,
@@ -2594,7 +2594,7 @@
      "score": -0.3869,
      "win_probability": 0.122,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 4,
@@ -2609,7 +2609,7 @@
      "score": 0.0372,
      "win_probability": 0.1864,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 5,
@@ -2624,7 +2624,7 @@
      "score": -0.4587,
      "win_probability": 0.1135,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 6,
@@ -2639,7 +2639,7 @@
      "score": -0.4491,
      "win_probability": 0.1146,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -2665,10 +2665,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-4-5",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -2697,7 +2697,7 @@
      "score": 0.5458,
      "win_probability": 0.2941,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -2712,7 +2712,7 @@
      "score": -0.1111,
      "win_probability": 0.1525,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 3,
@@ -2727,7 +2727,7 @@
      "score": -0.1705,
      "win_probability": 0.1437,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -2742,7 +2742,7 @@
      "score": -0.0422,
      "win_probability": 0.1634,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 5,
@@ -2757,7 +2757,7 @@
      "score": -0.1214,
      "win_probability": 0.1509,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 6,
@@ -2772,7 +2772,7 @@
      "score": -0.5797,
      "win_probability": 0.0954,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -2798,10 +2798,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-5",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -2830,7 +2830,7 @@
      "score": 0.5458,
      "win_probability": 0.3018,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -2845,7 +2845,7 @@
      "score": -0.2352,
      "win_probability": 0.1382,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -2860,7 +2860,7 @@
      "score": 0.1488,
      "win_probability": 0.2029,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 4,
@@ -2875,7 +2875,7 @@
      "score": -0.1634,
      "win_probability": 0.1485,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -2890,7 +2890,7 @@
      "score": -0.4587,
      "win_probability": 0.1105,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 6,
@@ -2931,10 +2931,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-5",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -2963,7 +2963,7 @@
      "score": 0.5834,
      "win_probability": 0.312,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -2978,7 +2978,7 @@
      "score": -0.0921,
      "win_probability": 0.1588,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 3,
@@ -2993,7 +2993,7 @@
      "score": -0.148,
      "win_probability": 0.1502,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -3008,7 +3008,7 @@
      "score": -0.1598,
      "win_probability": 0.1484,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -3023,7 +3023,7 @@
      "score": -0.4953,
      "win_probability": 0.1061,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 6,
@@ -3038,7 +3038,7 @@
      "score": -0.3353,
      "win_probability": 0.1245,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -3064,10 +3064,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-4",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -3096,7 +3096,7 @@
      "score": 0.5834,
      "win_probability": 0.2989,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -3111,7 +3111,7 @@
      "score": -0.11,
      "win_probability": 0.1494,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -3126,7 +3126,7 @@
      "score": 0.1239,
      "win_probability": 0.1888,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 4,
@@ -3141,7 +3141,7 @@
      "score": -0.1598,
      "win_probability": 0.1421,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 5,
@@ -3156,7 +3156,7 @@
      "score": -0.4953,
      "win_probability": 0.1016,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 6,
@@ -3171,7 +3171,7 @@
      "score": -0.3353,
      "win_probability": 0.1193,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -3197,10 +3197,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-5-2",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -16396,7 +16396,7 @@
      "score": 0.3747,
      "win_probability": 0.2664,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 2,
@@ -16411,7 +16411,7 @@
      "score": -0.0295,
      "win_probability": 0.1778,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 3,
@@ -16426,7 +16426,7 @@
      "score": -0.0085,
      "win_probability": 0.1816,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 4,
@@ -16441,7 +16441,7 @@
      "score": -0.1475,
      "win_probability": 0.158,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 5,
@@ -16456,7 +16456,7 @@
      "score": -0.4587,
      "win_probability": 0.1158,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 6,
@@ -16471,7 +16471,7 @@
      "score": -0.6001,
      "win_probability": 0.1005,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -16497,9 +16497,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 3,
+    "actual_trifecta": "3-4-5",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -16529,7 +16529,7 @@
      "score": 0.5834,
      "win_probability": 0.3203,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -16544,7 +16544,7 @@
      "score": -0.1147,
      "win_probability": 0.1593,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -16559,7 +16559,7 @@
      "score": -0.154,
      "win_probability": 0.1532,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 4,
@@ -16574,7 +16574,7 @@
      "score": -0.1475,
      "win_probability": 0.1542,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 5,
@@ -16589,7 +16589,7 @@
      "score": -0.4587,
      "win_probability": 0.113,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -16604,7 +16604,7 @@
      "score": -0.5797,
      "win_probability": 0.1001,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 3
     }
    ],
    "trifecta": [
@@ -16630,10 +16630,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-6",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -16662,7 +16662,7 @@
      "score": 0.5834,
      "win_probability": 0.3166,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -16677,7 +16677,7 @@
      "score": -0.1948,
      "win_probability": 0.1454,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 3,
@@ -16692,7 +16692,7 @@
      "score": -0.154,
      "win_probability": 0.1515,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -16707,7 +16707,7 @@
      "score": -0.1475,
      "win_probability": 0.1525,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 5,
@@ -16722,7 +16722,7 @@
      "score": -0.4953,
      "win_probability": 0.1077,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -16737,7 +16737,7 @@
      "score": -0.3353,
      "win_probability": 0.1264,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -16763,11 +16763,11 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
-    "trifecta_hit": false
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-4-3",
+    "win_hit": true,
+    "trifecta_hit": true
    },
    "predicted_at": "2027-01-01 06:31:06"
   },
@@ -16795,7 +16795,7 @@
      "score": 0.5458,
      "win_probability": 0.3047,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -16810,7 +16810,7 @@
      "score": -0.0713,
      "win_probability": 0.1644,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 3,
@@ -16825,7 +16825,7 @@
      "score": -0.2542,
      "win_probability": 0.1369,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -16840,7 +16840,7 @@
      "score": -0.3226,
      "win_probability": 0.1278,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 5,
@@ -16855,7 +16855,7 @@
      "score": -0.0415,
      "win_probability": 0.1694,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 6,
@@ -16870,7 +16870,7 @@
      "score": -0.6001,
      "win_probability": 0.0969,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -16896,10 +16896,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-5",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -16928,7 +16928,7 @@
      "score": 0.5834,
      "win_probability": 0.3198,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -16943,7 +16943,7 @@
      "score": -0.1712,
      "win_probability": 0.1504,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 3,
@@ -16958,7 +16958,7 @@
      "score": -0.0085,
      "win_probability": 0.1769,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -16973,7 +16973,7 @@
      "score": -0.4277,
      "win_probability": 0.1163,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -16988,7 +16988,7 @@
      "score": -0.4587,
      "win_probability": 0.1128,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -17003,7 +17003,7 @@
      "score": -0.3651,
      "win_probability": 0.1239,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     }
    ],
    "trifecta": [
@@ -17029,10 +17029,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-6",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -17061,7 +17061,7 @@
      "score": 0.5834,
      "win_probability": 0.3188,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -17076,7 +17076,7 @@
      "score": -0.1712,
      "win_probability": 0.1499,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -17091,7 +17091,7 @@
      "score": -0.0193,
      "win_probability": 0.1745,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 4,
@@ -17106,7 +17106,7 @@
      "score": -0.3841,
      "win_probability": 0.1212,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -17121,7 +17121,7 @@
      "score": -0.4953,
      "win_probability": 0.1084,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -17136,7 +17136,7 @@
      "score": -0.3353,
      "win_probability": 0.1272,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -17162,10 +17162,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-4",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -17194,7 +17194,7 @@
      "score": 0.5458,
      "win_probability": 0.308,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 2,
@@ -17209,7 +17209,7 @@
      "score": -0.0903,
      "win_probability": 0.163,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 3,
@@ -17224,7 +17224,7 @@
      "score": 0.0587,
      "win_probability": 0.1892,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 4,
@@ -17239,7 +17239,7 @@
      "score": -0.3226,
      "win_probability": 0.1292,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -17254,7 +17254,7 @@
      "score": -0.4953,
      "win_probability": 0.1087,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 6,
@@ -17269,7 +17269,7 @@
      "score": -0.561,
      "win_probability": 0.1018,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -17295,9 +17295,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 3,
+    "actual_trifecta": "3-1-5",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -17327,7 +17327,7 @@
      "score": 0.5458,
      "win_probability": 0.3015,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 2,
@@ -17342,7 +17342,7 @@
      "score": 0.0349,
      "win_probability": 0.1809,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 3,
@@ -17357,7 +17357,7 @@
      "score": -0.1505,
      "win_probability": 0.1503,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 4,
@@ -17372,7 +17372,7 @@
      "score": -0.0699,
      "win_probability": 0.1629,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -17387,7 +17387,7 @@
      "score": -0.4953,
      "win_probability": 0.1065,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -17402,7 +17402,7 @@
      "score": -0.5797,
      "win_probability": 0.0978,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -17428,9 +17428,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 2,
+    "actual_trifecta": "2-1-4",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -17460,7 +17460,7 @@
      "score": 0.5512,
      "win_probability": 0.323,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -17475,7 +17475,7 @@
      "score": -0.1905,
      "win_probability": 0.1539,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -17505,7 +17505,7 @@
      "score": -0.4302,
      "win_probability": 0.1211,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -17520,7 +17520,7 @@
      "score": -0.5157,
      "win_probability": 0.1111,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 6,
@@ -17535,7 +17535,7 @@
      "score": -0.6001,
      "win_probability": 0.1021,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -17561,10 +17561,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-5",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -17992,7 +17992,7 @@
      "score": 0.5458,
      "win_probability": 0.2977,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -18007,7 +18007,7 @@
      "score": 0.0706,
      "win_probability": 0.1851,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -18022,7 +18022,7 @@
      "score": -0.1111,
      "win_probability": 0.1543,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -18037,7 +18037,7 @@
      "score": -0.2542,
      "win_probability": 0.1338,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -18052,7 +18052,7 @@
      "score": -0.5157,
      "win_probability": 0.103,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -18067,7 +18067,7 @@
      "score": -0.3128,
      "win_probability": 0.1261,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -18093,11 +18093,11 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
-    "trifecta_hit": false
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-3",
+    "win_hit": true,
+    "trifecta_hit": true
    },
    "predicted_at": "2027-01-01 06:31:06"
   },
@@ -18125,7 +18125,7 @@
      "score": 0.5458,
      "win_probability": 0.2983,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 2,
@@ -18140,7 +18140,7 @@
      "score": -0.0485,
      "win_probability": 0.1646,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -18155,7 +18155,7 @@
      "score": -0.2338,
      "win_probability": 0.1368,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 4,
@@ -18170,7 +18170,7 @@
      "score": -0.0422,
      "win_probability": 0.1657,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 5,
@@ -18185,7 +18185,7 @@
      "score": -0.2116,
      "win_probability": 0.1398,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -18200,7 +18200,7 @@
      "score": -0.6001,
      "win_probability": 0.0948,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -18226,9 +18226,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 4,
+    "actual_trifecta": "4-1-2",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -18258,7 +18258,7 @@
      "score": 0.5512,
      "win_probability": 0.3094,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 2,
@@ -18273,7 +18273,7 @@
      "score": -0.2384,
      "win_probability": 0.1404,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -18288,7 +18288,7 @@
      "score": -0.3159,
      "win_probability": 0.13,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 4,
@@ -18303,7 +18303,7 @@
      "score": 0.0372,
      "win_probability": 0.185,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 5,
@@ -18318,7 +18318,7 @@
      "score": -0.4953,
      "win_probability": 0.1086,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 6,
@@ -18333,7 +18333,7 @@
      "score": -0.3426,
      "win_probability": 0.1266,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -18359,9 +18359,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 4,
+    "actual_trifecta": "4-1-2",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -18391,7 +18391,7 @@
      "score": 0.5834,
      "win_probability": 0.3202,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -18406,7 +18406,7 @@
      "score": -0.2141,
      "win_probability": 0.1442,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -18436,7 +18436,7 @@
      "score": -0.0753,
      "win_probability": 0.1657,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 5,
@@ -18451,7 +18451,7 @@
      "score": -0.3964,
      "win_probability": 0.1202,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -18466,7 +18466,7 @@
      "score": -0.6001,
      "win_probability": 0.098,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -18492,10 +18492,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-4-2",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -18524,7 +18524,7 @@
      "score": 0.5834,
      "win_probability": 0.3136,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -18539,7 +18539,7 @@
      "score": 0.0706,
      "win_probability": 0.1878,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -18554,7 +18554,7 @@
      "score": -0.0136,
      "win_probability": 0.1726,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -18569,7 +18569,7 @@
      "score": -0.3824,
      "win_probability": 0.1194,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 5,
@@ -18584,7 +18584,7 @@
      "score": -0.4587,
      "win_probability": 0.1106,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -18599,7 +18599,7 @@
      "score": -0.6001,
      "win_probability": 0.096,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -18625,11 +18625,11 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
-    "trifecta_hit": false
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-3",
+    "win_hit": true,
+    "trifecta_hit": true
    },
    "predicted_at": "2027-01-01 06:31:06"
   },
@@ -18657,7 +18657,7 @@
      "score": 0.5834,
      "win_probability": 0.3217,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -18672,7 +18672,7 @@
      "score": -0.2779,
      "win_probability": 0.136,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 3,
@@ -18687,7 +18687,7 @@
      "score": -0.2338,
      "win_probability": 0.1421,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 4,
@@ -18702,7 +18702,7 @@
      "score": 0.0372,
      "win_probability": 0.1863,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -18717,7 +18717,7 @@
      "score": -0.4766,
      "win_probability": 0.1115,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 6,
@@ -18732,7 +18732,7 @@
      "score": -0.561,
      "win_probability": 0.1024,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -18758,10 +18758,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-5-4",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -18790,7 +18790,7 @@
      "score": 0.5834,
      "win_probability": 0.303,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -18805,7 +18805,7 @@
      "score": -0.0957,
      "win_probability": 0.1536,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -18820,7 +18820,7 @@
      "score": -0.1301,
      "win_probability": 0.1484,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 4,
@@ -18835,7 +18835,7 @@
      "score": -0.1778,
      "win_probability": 0.1415,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -18850,7 +18850,7 @@
      "score": -0.2116,
      "win_probability": 0.1368,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -18865,7 +18865,7 @@
      "score": -0.3723,
      "win_probability": 0.1165,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -18891,10 +18891,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-4",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -18923,7 +18923,7 @@
      "score": 0.5834,
      "win_probability": 0.3018,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -18938,7 +18938,7 @@
      "score": -0.1111,
      "win_probability": 0.1507,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 3,
@@ -18953,7 +18953,7 @@
      "score": -0.129,
      "win_probability": 0.148,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -18968,7 +18968,7 @@
      "score": -0.1598,
      "win_probability": 0.1435,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -18983,7 +18983,7 @@
      "score": -0.0415,
      "win_probability": 0.1616,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 6,
@@ -18998,7 +18998,7 @@
      "score": -0.5797,
      "win_probability": 0.0943,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -19024,10 +19024,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-5-3",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -19056,7 +19056,7 @@
      "score": 0.5458,
      "win_probability": 0.2878,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 2,
@@ -19071,7 +19071,7 @@
      "score": -0.129,
      "win_probability": 0.1465,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 3,
@@ -19086,7 +19086,7 @@
      "score": 0.0909,
      "win_probability": 0.1826,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 4,
@@ -19101,7 +19101,7 @@
      "score": -0.1598,
      "win_probability": 0.1421,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -19116,7 +19116,7 @@
      "score": -0.1214,
      "win_probability": 0.1477,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 6,
@@ -19131,7 +19131,7 @@
      "score": -0.5797,
      "win_probability": 0.0934,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -19157,9 +19157,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 3,
+    "actual_trifecta": "3-1-4",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -22381,7 +22381,7 @@
      "score": 0.2887,
      "win_probability": 0.2689,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 2,
@@ -22396,7 +22396,7 @@
      "score": -0.343,
      "win_probability": 0.143,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 3,
@@ -22411,7 +22411,7 @@
      "score": -0.1225,
      "win_probability": 0.1783,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -22426,7 +22426,7 @@
      "score": -0.3431,
      "win_probability": 0.143,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 5,
@@ -22441,7 +22441,7 @@
      "score": -0.5706,
      "win_probability": 0.1139,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 6,
@@ -22456,7 +22456,7 @@
      "score": -0.2757,
      "win_probability": 0.1529,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -22482,9 +22482,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 4,
+    "actual_trifecta": "4-1-3",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -22514,7 +22514,7 @@
      "score": 0.2887,
      "win_probability": 0.2579,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -22529,7 +22529,7 @@
      "score": -0.2779,
      "win_probability": 0.1463,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 3,
@@ -22544,7 +22544,7 @@
      "score": -0.2809,
      "win_probability": 0.1459,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -22559,7 +22559,7 @@
      "score": -0.1715,
      "win_probability": 0.1628,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -22574,7 +22574,7 @@
      "score": -0.3459,
      "win_probability": 0.1367,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 6,
@@ -22589,7 +22589,7 @@
      "score": -0.25,
      "win_probability": 0.1505,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 4
     }
    ],
    "trifecta": [
@@ -22615,10 +22615,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-4",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -22647,7 +22647,7 @@
      "score": 0.2846,
      "win_probability": 0.2585,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 2,
@@ -22662,7 +22662,7 @@
      "score": -0.2541,
      "win_probability": 0.1508,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -22677,7 +22677,7 @@
      "score": -0.2059,
      "win_probability": 0.1583,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -22692,7 +22692,7 @@
      "score": -0.4028,
      "win_probability": 0.13,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 5,
@@ -22707,7 +22707,7 @@
      "score": -0.2533,
      "win_probability": 0.151,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 6,
@@ -22722,7 +22722,7 @@
      "score": -0.25,
      "win_probability": 0.1515,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 1
     }
    ],
    "trifecta": [
@@ -22748,9 +22748,9 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
+    "has_result": true,
+    "actual_first": 6,
+    "actual_trifecta": "6-2-3",
     "win_hit": false,
     "trifecta_hit": false
    },
@@ -22780,7 +22780,7 @@
      "score": 0.5458,
      "win_probability": 0.3016,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -22795,7 +22795,7 @@
      "score": 0.0542,
      "win_probability": 0.1845,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -22810,7 +22810,7 @@
      "score": -0.2059,
      "win_probability": 0.1422,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -22825,7 +22825,7 @@
      "score": -0.2335,
      "win_probability": 0.1383,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 5,
@@ -22840,7 +22840,7 @@
      "score": -0.5502,
      "win_probability": 0.1008,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -22855,7 +22855,7 @@
      "score": -0.2757,
      "win_probability": 0.1326,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     }
    ],
    "trifecta": [
@@ -22881,10 +22881,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-2",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -22913,7 +22913,7 @@
      "score": 0.5458,
      "win_probability": 0.3028,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -22928,7 +22928,7 @@
      "score": 0.0109,
      "win_probability": 0.1774,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 3,
@@ -22943,7 +22943,7 @@
      "score": -0.027,
      "win_probability": 0.1708,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -22958,7 +22958,7 @@
      "score": -0.1715,
      "win_probability": 0.1478,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -22973,7 +22973,7 @@
      "score": -0.5136,
      "win_probability": 0.105,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 6,
@@ -22988,7 +22988,7 @@
      "score": -0.6001,
      "win_probability": 0.0963,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -23014,10 +23014,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-5",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -23046,7 +23046,7 @@
      "score": 0.3113,
      "win_probability": 0.2532,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -23061,7 +23061,7 @@
      "score": 0.0109,
      "win_probability": 0.1875,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 3,
@@ -23076,7 +23076,7 @@
      "score": -0.0162,
      "win_probability": 0.1825,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -23091,7 +23091,7 @@
      "score": -0.3226,
      "win_probability": 0.1343,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -23106,7 +23106,7 @@
      "score": -0.2757,
      "win_probability": 0.1408,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 6,
@@ -23121,7 +23121,7 @@
      "score": -0.6001,
      "win_probability": 0.1018,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -23147,10 +23147,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-5-3",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -23179,7 +23179,7 @@
      "score": 0.4266,
      "win_probability": 0.2958,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -23194,7 +23194,7 @@
      "score": -0.2141,
      "win_probability": 0.1558,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -23209,7 +23209,7 @@
      "score": 0.0538,
      "win_probability": 0.2037,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 4,
@@ -23224,7 +23224,7 @@
      "score": -0.4489,
      "win_probability": 0.1232,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 5,
@@ -23239,7 +23239,7 @@
      "score": -0.5136,
      "win_probability": 0.1155,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 6,
@@ -23254,7 +23254,7 @@
      "score": -0.6001,
      "win_probability": 0.1059,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -23280,10 +23280,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-5-2",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -23312,7 +23312,7 @@
      "score": 0.2887,
      "win_probability": 0.2523,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -23327,7 +23327,7 @@
      "score": 0.0109,
      "win_probability": 0.1911,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -23342,7 +23342,7 @@
      "score": -0.2444,
      "win_probability": 0.148,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 4,
@@ -23357,7 +23357,7 @@
      "score": -0.0305,
      "win_probability": 0.1833,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -23372,7 +23372,7 @@
      "score": -0.5315,
      "win_probability": 0.1111,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -23387,7 +23387,7 @@
      "score": -0.504,
      "win_probability": 0.1142,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -23413,10 +23413,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-3",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 06:31:06"
@@ -23445,7 +23445,7 @@
      "score": 0.2521,
      "win_probability": 0.2463,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -23460,7 +23460,7 @@
      "score": -0.0145,
      "win_probability": 0.1887,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -23475,7 +23475,7 @@
      "score": -0.0524,
      "win_probability": 0.1816,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 4,
@@ -23490,7 +23490,7 @@
      "score": -0.4738,
      "win_probability": 0.1192,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -23505,7 +23505,7 @@
      "score": -0.2533,
      "win_probability": 0.1486,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 6,
@@ -23520,7 +23520,7 @@
      "score": -0.504,
      "win_probability": 0.1156,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -23546,10 +23546,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-5",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 21:02:19"
@@ -23578,7 +23578,7 @@
      "score": 0.5746,
      "win_probability": 0.3065,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -23593,7 +23593,7 @@
      "score": -0.1147,
      "win_probability": 0.1539,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 3,
@@ -23608,7 +23608,7 @@
      "score": -0.027,
      "win_probability": 0.168,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 4,
@@ -23623,7 +23623,7 @@
      "score": -0.1715,
      "win_probability": 0.1454,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 5,
@@ -23638,7 +23638,7 @@
      "score": -0.2865,
      "win_probability": 0.1296,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 6,
@@ -23653,7 +23653,7 @@
      "score": -0.5797,
      "win_probability": 0.0967,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -23679,10 +23679,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-4-2",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 21:02:19"
@@ -23711,7 +23711,7 @@
      "score": 0.5834,
      "win_probability": 0.318,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -23726,7 +23726,7 @@
      "score": 0.0109,
      "win_probability": 0.1794,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 3,
@@ -23741,7 +23741,7 @@
      "score": -0.0268,
      "win_probability": 0.1728,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 4,
@@ -23756,7 +23756,7 @@
      "score": -0.3405,
      "win_probability": 0.1262,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     },
     {
      "boat_number": 5,
@@ -23771,7 +23771,7 @@
      "score": -0.5502,
      "win_probability": 0.1024,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 6,
@@ -23786,7 +23786,7 @@
      "score": -0.561,
      "win_probability": 0.1013,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     }
    ],
    "trifecta": [
@@ -23812,10 +23812,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-2-4",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 21:02:19"
@@ -23844,7 +23844,7 @@
      "score": 0.5834,
      "win_probability": 0.3205,
      "predicted_rank": 1,
-     "actual_place": null
+     "actual_place": 1
     },
     {
      "boat_number": 2,
@@ -23859,7 +23859,7 @@
      "score": -0.0138,
      "win_probability": 0.1764,
      "predicted_rank": 2,
-     "actual_place": null
+     "actual_place": 4
     },
     {
      "boat_number": 3,
@@ -23874,7 +23874,7 @@
      "score": -0.2059,
      "win_probability": 0.1456,
      "predicted_rank": 3,
-     "actual_place": null
+     "actual_place": 2
     },
     {
      "boat_number": 4,
@@ -23889,7 +23889,7 @@
      "score": -0.4277,
      "win_probability": 0.1166,
      "predicted_rank": 5,
-     "actual_place": null
+     "actual_place": 5
     },
     {
      "boat_number": 5,
@@ -23904,7 +23904,7 @@
      "score": -0.5315,
      "win_probability": 0.1051,
      "predicted_rank": 6,
-     "actual_place": null
+     "actual_place": 6
     },
     {
      "boat_number": 6,
@@ -23919,7 +23919,7 @@
      "score": -0.2757,
      "win_probability": 0.1358,
      "predicted_rank": 4,
-     "actual_place": null
+     "actual_place": 3
     }
    ],
    "trifecta": [
@@ -23945,10 +23945,10 @@
     }
    ],
    "result": {
-    "has_result": false,
-    "actual_first": null,
-    "actual_trifecta": null,
-    "win_hit": false,
+    "has_result": true,
+    "actual_first": 1,
+    "actual_trifecta": "1-3-6",
+    "win_hit": true,
     "trifecta_hit": false
    },
    "predicted_at": "2027-01-01 21:02:19"
